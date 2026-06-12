@@ -9,7 +9,7 @@ function RouteComponent() {
         <div>
             <Link to="/">&larr; back</Link>
             <div>
-                <h1 className='titel'>Das war die Wahl</h1>
+                <h1 className='titel'>Das war die Landtags-Wahl in RLP</h1>
 
                 <p>Die schleichende Erosion der Demokratie setzt sich auch in RLP fort. Ein Stimmenanteil von über 20% ist eine Menetekel für die Zukunft der BRD!</p>
 
