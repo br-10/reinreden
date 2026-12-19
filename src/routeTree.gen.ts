@@ -9,31 +9,29 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as KontaktRouteImport } from './routes/kontakt'
-import { Route as ImpressumRouteImport } from './routes/impressum'
-import { Route as DieRedaktionRouteImport } from './routes/die-redaktion'
-import { Route as DatenschutzRouteImport } from './routes/datenschutz'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as Ausgabe2Rhein2RouteImport } from './routes/ausgabe2/rhein2'
-import { Route as Ausgabe1WarumGibtEsUnsRouteImport } from './routes/ausgabe1/warum-gibt-es-uns'
-import { Route as Ausgabe1WahlRouteImport } from './routes/ausgabe1/wahl'
-import { Route as Ausgabe1Rhein1RouteImport } from './routes/ausgabe1/rhein1'
-import { Route as Ausgabe1OrdnungsamtKillRouteImport } from './routes/ausgabe1/ordnungsamt-kill'
+import { Route as DatenschutzRouteImport } from './routes/datenschutz'
+import { Route as DieRedaktionRouteImport } from './routes/die-redaktion'
+import { Route as ImpressumRouteImport } from './routes/impressum'
+import { Route as KontaktRouteImport } from './routes/kontakt'
+import { Route as Ausgabe1AlmaRouteImport } from './routes/ausgabe1/alma'
+import { Route as Ausgabe1AnmeldungRouteImport } from './routes/ausgabe1/anmeldung'
+import { Route as Ausgabe1Autoren1RouteImport } from './routes/ausgabe1/autoren-1'
 import { Route as Ausgabe1BuergermeisterBacharachRouteImport } from './routes/ausgabe1/buergermeister-bacharach'
+import { Route as Ausgabe1ErschoepfungRouteImport } from './routes/ausgabe1/erschoepfung'
+import { Route as Ausgabe1FerienRouteImport } from './routes/ausgabe1/ferien'
+import { Route as Ausgabe1InteressantRouteImport } from './routes/ausgabe1/interessant'
+import { Route as Ausgabe1OrdnungsamtKillRouteImport } from './routes/ausgabe1/ordnungsamt-kill'
+import { Route as Ausgabe1Rhein1RouteImport } from './routes/ausgabe1/rhein1'
+import { Route as Ausgabe1TestRouteImport } from './routes/ausgabe1/test'
+import { Route as Ausgabe1UmweltschutzRouteImport } from './routes/ausgabe1/umweltschutz'
+import { Route as Ausgabe1WahlRouteImport } from './routes/ausgabe1/wahl'
+import { Route as Ausgabe1WarumGibtEsUnsRouteImport } from './routes/ausgabe1/warum-gibt-es-uns'
+import { Route as Ausgabe2Rhein2RouteImport } from './routes/ausgabe2/rhein2'
 
-const KontaktRoute = KontaktRouteImport.update({
-  id: '/kontakt',
-  path: '/kontakt',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ImpressumRoute = ImpressumRouteImport.update({
-  id: '/impressum',
-  path: '/impressum',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DieRedaktionRoute = DieRedaktionRouteImport.update({
-  id: '/die-redaktion',
-  path: '/die-redaktion',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DatenschutzRoute = DatenschutzRouteImport.update({
@@ -41,34 +39,34 @@ const DatenschutzRoute = DatenschutzRouteImport.update({
   path: '/datenschutz',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const DieRedaktionRoute = DieRedaktionRouteImport.update({
+  id: '/die-redaktion',
+  path: '/die-redaktion',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Ausgabe2Rhein2Route = Ausgabe2Rhein2RouteImport.update({
-  id: '/ausgabe2/rhein2',
-  path: '/ausgabe2/rhein2',
+const ImpressumRoute = ImpressumRouteImport.update({
+  id: '/impressum',
+  path: '/impressum',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Ausgabe1WarumGibtEsUnsRoute = Ausgabe1WarumGibtEsUnsRouteImport.update({
-  id: '/ausgabe1/warum-gibt-es-uns',
-  path: '/ausgabe1/warum-gibt-es-uns',
+const KontaktRoute = KontaktRouteImport.update({
+  id: '/kontakt',
+  path: '/kontakt',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Ausgabe1WahlRoute = Ausgabe1WahlRouteImport.update({
-  id: '/ausgabe1/wahl',
-  path: '/ausgabe1/wahl',
+const Ausgabe1AlmaRoute = Ausgabe1AlmaRouteImport.update({
+  id: '/ausgabe1/alma',
+  path: '/ausgabe1/alma',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Ausgabe1Rhein1Route = Ausgabe1Rhein1RouteImport.update({
-  id: '/ausgabe1/rhein1',
-  path: '/ausgabe1/rhein1',
+const Ausgabe1AnmeldungRoute = Ausgabe1AnmeldungRouteImport.update({
+  id: '/ausgabe1/anmeldung',
+  path: '/ausgabe1/anmeldung',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Ausgabe1OrdnungsamtKillRoute = Ausgabe1OrdnungsamtKillRouteImport.update({
-  id: '/ausgabe1/ordnungsamt-kill',
-  path: '/ausgabe1/ordnungsamt-kill',
+const Ausgabe1Autoren1Route = Ausgabe1Autoren1RouteImport.update({
+  id: '/ausgabe1/autoren-1',
+  path: '/ausgabe1/autoren-1',
   getParentRoute: () => rootRouteImport,
 } as any)
 const Ausgabe1BuergermeisterBacharachRoute =
@@ -77,6 +75,56 @@ const Ausgabe1BuergermeisterBacharachRoute =
     path: '/ausgabe1/buergermeister-bacharach',
     getParentRoute: () => rootRouteImport,
   } as any)
+const Ausgabe1ErschoepfungRoute = Ausgabe1ErschoepfungRouteImport.update({
+  id: '/ausgabe1/erschoepfung',
+  path: '/ausgabe1/erschoepfung',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Ausgabe1FerienRoute = Ausgabe1FerienRouteImport.update({
+  id: '/ausgabe1/ferien',
+  path: '/ausgabe1/ferien',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Ausgabe1InteressantRoute = Ausgabe1InteressantRouteImport.update({
+  id: '/ausgabe1/interessant',
+  path: '/ausgabe1/interessant',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Ausgabe1OrdnungsamtKillRoute = Ausgabe1OrdnungsamtKillRouteImport.update({
+  id: '/ausgabe1/ordnungsamt-kill',
+  path: '/ausgabe1/ordnungsamt-kill',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Ausgabe1Rhein1Route = Ausgabe1Rhein1RouteImport.update({
+  id: '/ausgabe1/rhein1',
+  path: '/ausgabe1/rhein1',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Ausgabe1TestRoute = Ausgabe1TestRouteImport.update({
+  id: '/ausgabe1/test',
+  path: '/ausgabe1/test',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Ausgabe1UmweltschutzRoute = Ausgabe1UmweltschutzRouteImport.update({
+  id: '/ausgabe1/umweltschutz',
+  path: '/ausgabe1/umweltschutz',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Ausgabe1WahlRoute = Ausgabe1WahlRouteImport.update({
+  id: '/ausgabe1/wahl',
+  path: '/ausgabe1/wahl',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Ausgabe1WarumGibtEsUnsRoute = Ausgabe1WarumGibtEsUnsRouteImport.update({
+  id: '/ausgabe1/warum-gibt-es-uns',
+  path: '/ausgabe1/warum-gibt-es-uns',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Ausgabe2Rhein2Route = Ausgabe2Rhein2RouteImport.update({
+  id: '/ausgabe2/rhein2',
+  path: '/ausgabe2/rhein2',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -84,9 +132,17 @@ export interface FileRoutesByFullPath {
   '/die-redaktion': typeof DieRedaktionRoute
   '/impressum': typeof ImpressumRoute
   '/kontakt': typeof KontaktRoute
+  '/ausgabe1/alma': typeof Ausgabe1AlmaRoute
+  '/ausgabe1/anmeldung': typeof Ausgabe1AnmeldungRoute
+  '/ausgabe1/autoren-1': typeof Ausgabe1Autoren1Route
   '/ausgabe1/buergermeister-bacharach': typeof Ausgabe1BuergermeisterBacharachRoute
+  '/ausgabe1/erschoepfung': typeof Ausgabe1ErschoepfungRoute
+  '/ausgabe1/ferien': typeof Ausgabe1FerienRoute
+  '/ausgabe1/interessant': typeof Ausgabe1InteressantRoute
   '/ausgabe1/ordnungsamt-kill': typeof Ausgabe1OrdnungsamtKillRoute
   '/ausgabe1/rhein1': typeof Ausgabe1Rhein1Route
+  '/ausgabe1/test': typeof Ausgabe1TestRoute
+  '/ausgabe1/umweltschutz': typeof Ausgabe1UmweltschutzRoute
   '/ausgabe1/wahl': typeof Ausgabe1WahlRoute
   '/ausgabe1/warum-gibt-es-uns': typeof Ausgabe1WarumGibtEsUnsRoute
   '/ausgabe2/rhein2': typeof Ausgabe2Rhein2Route
@@ -97,9 +153,17 @@ export interface FileRoutesByTo {
   '/die-redaktion': typeof DieRedaktionRoute
   '/impressum': typeof ImpressumRoute
   '/kontakt': typeof KontaktRoute
+  '/ausgabe1/alma': typeof Ausgabe1AlmaRoute
+  '/ausgabe1/anmeldung': typeof Ausgabe1AnmeldungRoute
+  '/ausgabe1/autoren-1': typeof Ausgabe1Autoren1Route
   '/ausgabe1/buergermeister-bacharach': typeof Ausgabe1BuergermeisterBacharachRoute
+  '/ausgabe1/erschoepfung': typeof Ausgabe1ErschoepfungRoute
+  '/ausgabe1/ferien': typeof Ausgabe1FerienRoute
+  '/ausgabe1/interessant': typeof Ausgabe1InteressantRoute
   '/ausgabe1/ordnungsamt-kill': typeof Ausgabe1OrdnungsamtKillRoute
   '/ausgabe1/rhein1': typeof Ausgabe1Rhein1Route
+  '/ausgabe1/test': typeof Ausgabe1TestRoute
+  '/ausgabe1/umweltschutz': typeof Ausgabe1UmweltschutzRoute
   '/ausgabe1/wahl': typeof Ausgabe1WahlRoute
   '/ausgabe1/warum-gibt-es-uns': typeof Ausgabe1WarumGibtEsUnsRoute
   '/ausgabe2/rhein2': typeof Ausgabe2Rhein2Route
@@ -111,9 +175,17 @@ export interface FileRoutesById {
   '/die-redaktion': typeof DieRedaktionRoute
   '/impressum': typeof ImpressumRoute
   '/kontakt': typeof KontaktRoute
+  '/ausgabe1/alma': typeof Ausgabe1AlmaRoute
+  '/ausgabe1/anmeldung': typeof Ausgabe1AnmeldungRoute
+  '/ausgabe1/autoren-1': typeof Ausgabe1Autoren1Route
   '/ausgabe1/buergermeister-bacharach': typeof Ausgabe1BuergermeisterBacharachRoute
+  '/ausgabe1/erschoepfung': typeof Ausgabe1ErschoepfungRoute
+  '/ausgabe1/ferien': typeof Ausgabe1FerienRoute
+  '/ausgabe1/interessant': typeof Ausgabe1InteressantRoute
   '/ausgabe1/ordnungsamt-kill': typeof Ausgabe1OrdnungsamtKillRoute
   '/ausgabe1/rhein1': typeof Ausgabe1Rhein1Route
+  '/ausgabe1/test': typeof Ausgabe1TestRoute
+  '/ausgabe1/umweltschutz': typeof Ausgabe1UmweltschutzRoute
   '/ausgabe1/wahl': typeof Ausgabe1WahlRoute
   '/ausgabe1/warum-gibt-es-uns': typeof Ausgabe1WarumGibtEsUnsRoute
   '/ausgabe2/rhein2': typeof Ausgabe2Rhein2Route
@@ -126,9 +198,17 @@ export interface FileRouteTypes {
     | '/die-redaktion'
     | '/impressum'
     | '/kontakt'
+    | '/ausgabe1/alma'
+    | '/ausgabe1/anmeldung'
+    | '/ausgabe1/autoren-1'
     | '/ausgabe1/buergermeister-bacharach'
+    | '/ausgabe1/erschoepfung'
+    | '/ausgabe1/ferien'
+    | '/ausgabe1/interessant'
     | '/ausgabe1/ordnungsamt-kill'
     | '/ausgabe1/rhein1'
+    | '/ausgabe1/test'
+    | '/ausgabe1/umweltschutz'
     | '/ausgabe1/wahl'
     | '/ausgabe1/warum-gibt-es-uns'
     | '/ausgabe2/rhein2'
@@ -139,9 +219,17 @@ export interface FileRouteTypes {
     | '/die-redaktion'
     | '/impressum'
     | '/kontakt'
+    | '/ausgabe1/alma'
+    | '/ausgabe1/anmeldung'
+    | '/ausgabe1/autoren-1'
     | '/ausgabe1/buergermeister-bacharach'
+    | '/ausgabe1/erschoepfung'
+    | '/ausgabe1/ferien'
+    | '/ausgabe1/interessant'
     | '/ausgabe1/ordnungsamt-kill'
     | '/ausgabe1/rhein1'
+    | '/ausgabe1/test'
+    | '/ausgabe1/umweltschutz'
     | '/ausgabe1/wahl'
     | '/ausgabe1/warum-gibt-es-uns'
     | '/ausgabe2/rhein2'
@@ -152,9 +240,17 @@ export interface FileRouteTypes {
     | '/die-redaktion'
     | '/impressum'
     | '/kontakt'
+    | '/ausgabe1/alma'
+    | '/ausgabe1/anmeldung'
+    | '/ausgabe1/autoren-1'
     | '/ausgabe1/buergermeister-bacharach'
+    | '/ausgabe1/erschoepfung'
+    | '/ausgabe1/ferien'
+    | '/ausgabe1/interessant'
     | '/ausgabe1/ordnungsamt-kill'
     | '/ausgabe1/rhein1'
+    | '/ausgabe1/test'
+    | '/ausgabe1/umweltschutz'
     | '/ausgabe1/wahl'
     | '/ausgabe1/warum-gibt-es-uns'
     | '/ausgabe2/rhein2'
@@ -166,9 +262,17 @@ export interface RootRouteChildren {
   DieRedaktionRoute: typeof DieRedaktionRoute
   ImpressumRoute: typeof ImpressumRoute
   KontaktRoute: typeof KontaktRoute
+  Ausgabe1AlmaRoute: typeof Ausgabe1AlmaRoute
+  Ausgabe1AnmeldungRoute: typeof Ausgabe1AnmeldungRoute
+  Ausgabe1Autoren1Route: typeof Ausgabe1Autoren1Route
   Ausgabe1BuergermeisterBacharachRoute: typeof Ausgabe1BuergermeisterBacharachRoute
+  Ausgabe1ErschoepfungRoute: typeof Ausgabe1ErschoepfungRoute
+  Ausgabe1FerienRoute: typeof Ausgabe1FerienRoute
+  Ausgabe1InteressantRoute: typeof Ausgabe1InteressantRoute
   Ausgabe1OrdnungsamtKillRoute: typeof Ausgabe1OrdnungsamtKillRoute
   Ausgabe1Rhein1Route: typeof Ausgabe1Rhein1Route
+  Ausgabe1TestRoute: typeof Ausgabe1TestRoute
+  Ausgabe1UmweltschutzRoute: typeof Ausgabe1UmweltschutzRoute
   Ausgabe1WahlRoute: typeof Ausgabe1WahlRoute
   Ausgabe1WarumGibtEsUnsRoute: typeof Ausgabe1WarumGibtEsUnsRoute
   Ausgabe2Rhein2Route: typeof Ausgabe2Rhein2Route
@@ -176,25 +280,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/kontakt': {
-      id: '/kontakt'
-      path: '/kontakt'
-      fullPath: '/kontakt'
-      preLoaderRoute: typeof KontaktRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/impressum': {
-      id: '/impressum'
-      path: '/impressum'
-      fullPath: '/impressum'
-      preLoaderRoute: typeof ImpressumRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/die-redaktion': {
-      id: '/die-redaktion'
-      path: '/die-redaktion'
-      fullPath: '/die-redaktion'
-      preLoaderRoute: typeof DieRedaktionRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/datenschutz': {
@@ -204,39 +294,74 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DatenschutzRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/die-redaktion': {
+      id: '/die-redaktion'
+      path: '/die-redaktion'
+      fullPath: '/die-redaktion'
+      preLoaderRoute: typeof DieRedaktionRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/ausgabe2/rhein2': {
-      id: '/ausgabe2/rhein2'
-      path: '/ausgabe2/rhein2'
-      fullPath: '/ausgabe2/rhein2'
-      preLoaderRoute: typeof Ausgabe2Rhein2RouteImport
+    '/impressum': {
+      id: '/impressum'
+      path: '/impressum'
+      fullPath: '/impressum'
+      preLoaderRoute: typeof ImpressumRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/ausgabe1/warum-gibt-es-uns': {
-      id: '/ausgabe1/warum-gibt-es-uns'
-      path: '/ausgabe1/warum-gibt-es-uns'
-      fullPath: '/ausgabe1/warum-gibt-es-uns'
-      preLoaderRoute: typeof Ausgabe1WarumGibtEsUnsRouteImport
+    '/kontakt': {
+      id: '/kontakt'
+      path: '/kontakt'
+      fullPath: '/kontakt'
+      preLoaderRoute: typeof KontaktRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/ausgabe1/wahl': {
-      id: '/ausgabe1/wahl'
-      path: '/ausgabe1/wahl'
-      fullPath: '/ausgabe1/wahl'
-      preLoaderRoute: typeof Ausgabe1WahlRouteImport
+    '/ausgabe1/alma': {
+      id: '/ausgabe1/alma'
+      path: '/ausgabe1/alma'
+      fullPath: '/ausgabe1/alma'
+      preLoaderRoute: typeof Ausgabe1AlmaRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/ausgabe1/rhein1': {
-      id: '/ausgabe1/rhein1'
-      path: '/ausgabe1/rhein1'
-      fullPath: '/ausgabe1/rhein1'
-      preLoaderRoute: typeof Ausgabe1Rhein1RouteImport
+    '/ausgabe1/anmeldung': {
+      id: '/ausgabe1/anmeldung'
+      path: '/ausgabe1/anmeldung'
+      fullPath: '/ausgabe1/anmeldung'
+      preLoaderRoute: typeof Ausgabe1AnmeldungRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ausgabe1/autoren-1': {
+      id: '/ausgabe1/autoren-1'
+      path: '/ausgabe1/autoren-1'
+      fullPath: '/ausgabe1/autoren-1'
+      preLoaderRoute: typeof Ausgabe1Autoren1RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ausgabe1/buergermeister-bacharach': {
+      id: '/ausgabe1/buergermeister-bacharach'
+      path: '/ausgabe1/buergermeister-bacharach'
+      fullPath: '/ausgabe1/buergermeister-bacharach'
+      preLoaderRoute: typeof Ausgabe1BuergermeisterBacharachRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ausgabe1/erschoepfung': {
+      id: '/ausgabe1/erschoepfung'
+      path: '/ausgabe1/erschoepfung'
+      fullPath: '/ausgabe1/erschoepfung'
+      preLoaderRoute: typeof Ausgabe1ErschoepfungRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ausgabe1/ferien': {
+      id: '/ausgabe1/ferien'
+      path: '/ausgabe1/ferien'
+      fullPath: '/ausgabe1/ferien'
+      preLoaderRoute: typeof Ausgabe1FerienRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ausgabe1/interessant': {
+      id: '/ausgabe1/interessant'
+      path: '/ausgabe1/interessant'
+      fullPath: '/ausgabe1/interessant'
+      preLoaderRoute: typeof Ausgabe1InteressantRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ausgabe1/ordnungsamt-kill': {
@@ -246,11 +371,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Ausgabe1OrdnungsamtKillRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/ausgabe1/buergermeister-bacharach': {
-      id: '/ausgabe1/buergermeister-bacharach'
-      path: '/ausgabe1/buergermeister-bacharach'
-      fullPath: '/ausgabe1/buergermeister-bacharach'
-      preLoaderRoute: typeof Ausgabe1BuergermeisterBacharachRouteImport
+    '/ausgabe1/rhein1': {
+      id: '/ausgabe1/rhein1'
+      path: '/ausgabe1/rhein1'
+      fullPath: '/ausgabe1/rhein1'
+      preLoaderRoute: typeof Ausgabe1Rhein1RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ausgabe1/test': {
+      id: '/ausgabe1/test'
+      path: '/ausgabe1/test'
+      fullPath: '/ausgabe1/test'
+      preLoaderRoute: typeof Ausgabe1TestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ausgabe1/umweltschutz': {
+      id: '/ausgabe1/umweltschutz'
+      path: '/ausgabe1/umweltschutz'
+      fullPath: '/ausgabe1/umweltschutz'
+      preLoaderRoute: typeof Ausgabe1UmweltschutzRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ausgabe1/wahl': {
+      id: '/ausgabe1/wahl'
+      path: '/ausgabe1/wahl'
+      fullPath: '/ausgabe1/wahl'
+      preLoaderRoute: typeof Ausgabe1WahlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ausgabe1/warum-gibt-es-uns': {
+      id: '/ausgabe1/warum-gibt-es-uns'
+      path: '/ausgabe1/warum-gibt-es-uns'
+      fullPath: '/ausgabe1/warum-gibt-es-uns'
+      preLoaderRoute: typeof Ausgabe1WarumGibtEsUnsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ausgabe2/rhein2': {
+      id: '/ausgabe2/rhein2'
+      path: '/ausgabe2/rhein2'
+      fullPath: '/ausgabe2/rhein2'
+      preLoaderRoute: typeof Ausgabe2Rhein2RouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -262,9 +422,17 @@ const rootRouteChildren: RootRouteChildren = {
   DieRedaktionRoute: DieRedaktionRoute,
   ImpressumRoute: ImpressumRoute,
   KontaktRoute: KontaktRoute,
+  Ausgabe1AlmaRoute: Ausgabe1AlmaRoute,
+  Ausgabe1AnmeldungRoute: Ausgabe1AnmeldungRoute,
+  Ausgabe1Autoren1Route: Ausgabe1Autoren1Route,
   Ausgabe1BuergermeisterBacharachRoute: Ausgabe1BuergermeisterBacharachRoute,
+  Ausgabe1ErschoepfungRoute: Ausgabe1ErschoepfungRoute,
+  Ausgabe1FerienRoute: Ausgabe1FerienRoute,
+  Ausgabe1InteressantRoute: Ausgabe1InteressantRoute,
   Ausgabe1OrdnungsamtKillRoute: Ausgabe1OrdnungsamtKillRoute,
   Ausgabe1Rhein1Route: Ausgabe1Rhein1Route,
+  Ausgabe1TestRoute: Ausgabe1TestRoute,
+  Ausgabe1UmweltschutzRoute: Ausgabe1UmweltschutzRoute,
   Ausgabe1WahlRoute: Ausgabe1WahlRoute,
   Ausgabe1WarumGibtEsUnsRoute: Ausgabe1WarumGibtEsUnsRoute,
   Ausgabe2Rhein2Route: Ausgabe2Rhein2Route,

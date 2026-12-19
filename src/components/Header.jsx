@@ -12,7 +12,7 @@ export default function Header() {
 
   return (
     <div className='relative mx-1 my-4'>
-      <header className="rounded-xl pb-4 flex items-center bg-white text-gray-900 shadow-sm">
+      <header className="rounded-xl pb-4 flex items-center bg-gray-100 p-1 text-gray-900 shadow-sm">
 
         <button
           onClick={() => setIsOpen(true)}
@@ -21,14 +21,14 @@ export default function Header() {
         >
           <Menu size={39} />
         </button>
-        <h2 className="ml-4 text-green-400 mt-0  text-sm md:text-xl font-semibold">
+        <h2 className="ml-4 text-green-400 mt-0  text-md md:text-2  xl font-semibold">
           <Link to="/">
-            R(h)einreden. <br />Die Online-Zeitung für Bürger von Bürgern!
+            R(h)einreden. <br /><span className="text-sm lg:text-lg">Die Online-Zeitung für Bürger von Bürgern!</span>
           </Link>
 
         </h2>
 
-        {/* <motion.div
+         <motion.div
 
           initial={{ position: 'absolute', display: 'flex', right: 1500 }}
           animate={{ right: 10 }}
@@ -40,7 +40,7 @@ export default function Header() {
           <button className={sprache === 2 ? 'hover:text-green-500 mx-2 p-1 text-red-500 bg-gray-600 active:text-green-300 cursor-pointer px-3 mx-2' : 'text-green-500 cursor-pointer px-3 mx-2'} onClick={() => setSprache(2)}>FR</button>
           <button className={sprache === 3 ? 'hover:text-green-500 mx-2 p-1 text-red-500 bg-gray-600 cursor-pointer px-3 mx-2' : 'text-green-500 cursor-pointer px-3 mx-2'} onClick={() => setSprache(3)}>UK</button>
           <button className={sprache === 4 ? 'hover:text-green-500 mx-2 p-1 text-red-500 bg-gray-600 cursor-pointer px-3 mx-2' : 'text-green-500 cursor-pointer px-3 mx-2'} onClick={() => setSprache(4)}>AR</button>
-        </motion.div> */}
+        </motion.div> 
 
       </header>
 

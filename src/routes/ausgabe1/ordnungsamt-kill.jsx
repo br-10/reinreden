@@ -1,4 +1,4 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute,Link } from '@tanstack/react-router'
 import B1 from '@/assets/ausgabe1/salon1-3.jpg'
 import B2 from '@/assets/ausgabe1/peter-klohmann.jpg'
 // import { Bilder } from '@/components/Bilder'
@@ -13,6 +13,7 @@ const Bilder = lazy(() => import('@/components/Bilder'))
 function RouteComponent() {
     return (
         <>
+         <Link to="/ausgabe1/rhein1">&larr; back</Link> 
             <h1>Die Stadtmühle in Sankt Lorchhausen</h1>
             <div className='flex flex-col gap-10 md:flex-row'>
 

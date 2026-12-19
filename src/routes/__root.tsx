@@ -79,19 +79,24 @@ export const Route = createRootRoute({
 
 function RootComponent() {
   const [sprache, setSprache] = React.useState<number>(0)
-  const [textslicewert, setTextSliceWert] = React.useState<number>(1)
+ 
   const [da, setDa] = React.useState("")
+  const lo = useLocation()
+  console.log("lo", lo)
+   console.log("sprache", sprache)
   return (
 
-    <div className='max-w-[1250px]  m-auto mt-0 '>
+    <div className='max-w-[1250px] m-auto   mt-0 '>
 
-      <MyContext.Provider value={{ da, setDa, sprache, setSprache, textslicewert, setTextSliceWert }}>
+      <MyContext.Provider value={{ da, setDa, sprache, setSprache }}>
 
         <Header />
         {/* <div className='bg-gray-500 p-2 ml-6 my-5 max-w-50'>
           <Me sprache={sprache} />
         </div> */}
-        <div className='relative mt-1 p-2  mx-1 bg-white rounded-md md:p-5'>
+        {/* <button onClick={() => setSprache((prev) => (prev + 1) )}>Sprache</button> */}
+         
+        <div className='relative  mt-1 p-2 min-h-[600px] mx-1 bg-white rounded-md md:p-5'>
           <Outlet />
         </div>
         {/* <TanStackDevtools

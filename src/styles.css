@@ -142,7 +142,7 @@ code {
   }
 
   body {
-    @apply bg-foreground font-bold text-background;
+    @apply bg-foreground text-gray-900 font-bold text-background;
 
   }
 
@@ -151,19 +151,24 @@ code {
   }
 
   p, span {
-    @apply mb-3 font-normal text-gray-900;
+    @apply mb-0 font-normal text-gray-900;
   }
 
   li {
     @apply my-2 hover:text-yellow-400;
   }
-
+h1 {
+    @apply text-2xl tracking-wider text-gray-900;
+  }
   h2 {
     @apply text-xl tracking-wider text-gray-400;
   }
 
   h2.titel {
     @apply text-3xl tracking-widest text-gray-400 my-5;
+  }
+  h2.arttitel {
+    @apply text-xl ml-2  mt-2 tracking-widest text-green-700 hover:text-green-800;
   }
 
   h1.titel {
@@ -175,7 +180,7 @@ code {
   }
 
   article {
-    @apply py-9;
+    @apply py-4;
   }
 
   p.meinung {
@@ -228,10 +233,20 @@ code {
 h1 {
   margin-bottom: 20px;
   font-family: 'Roboto Slab';
+  font-weight: bold;
 
 
 }
+h1.titel{
+  font-family: 'Roboto Slab';
+  font-weight: bold;
+ 
+}
 
+  
+.bolder {
+  font-weight: 600;
+}
 main {
   border: 1px red solid;
 }
