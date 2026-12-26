@@ -9,9 +9,31 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false)
   const { sprache, setSprache, setTextSliceWert, textslicewert } = React.useContext(MyContext)
 
+  function Sprachen(){
+    return(
+
+      <motion.div
+
+          initial={{ position: 'absolute', display: 'flex', top:4,}}
+          animate={{ right: 10 }}
+          transition={{ duration: 2 }}
+          className='mb-10 rounded-md bg-white p-0'>
+          <button className={sprache === 0 ? 'hover:text-green-500 mx-2 p-1 text-red-500  active:text-green-300 cursor-pointer' : 'mx-2 text-green-500 cursor-pointer'} onClick={() => setSprache(0)}>D</button>
+        
+          <button className={sprache === 1 ? 'hover:text-green-500 mx-2 p-1 text-red-500  active:text-green-300 cursor-pointer  mx-2' : 'text-green-500 cursor-pointer  mx-2'} onClick={() => setSprache(1)}>EN</button>
+          <button className={sprache === 2 ? 'hover:text-green-500 mx-2 p-1 text-red-500  active:text-green-300 cursor-pointer  mx-2' : 'text-green-500 cursor-pointer  mx-2'} onClick={() => setSprache(2)}>FR</button>
+          <button className={sprache === 3 ? 'hover:text-green-500 mx-2 p-1 text-red-500  cursor-pointer  mx-2' : 'text-green-500 cursor-pointer  mx-2'} onClick={() => setSprache(3)}>UK</button>
+          <button className={sprache === 4 ? 'hover:text-green-500 mx-2 p-1 text-red-500  cursor-pointer  mx-2' : 'text-green-500 cursor-pointer  mx-2'} onClick={() => setSprache(4)}>AR</button>
+        </motion.div> 
+  
+   )
+  }
 
   return (
-    <div className='relative mx-1 my-4'>
+    <>
+    
+    <div className='relative mx-1 mt-11 bg-red-100 my-4 max-w-[900px]'>
+      {/* <Sprachen /> */}
       <header className="rounded-xl pb-4 flex items-center bg-gray-100 p-1 text-gray-900 shadow-sm">
 
         <button
@@ -28,19 +50,7 @@ export default function Header() {
 
         </h2>
 
-         <motion.div
 
-          initial={{ position: 'absolute', display: 'flex', right: 1500 }}
-          animate={{ right: 10 }}
-          transition={{ duration: 2 }}
-          className='mb-10 rounded-md bg-gray-700 p-0'>
-          <button className={sprache === 0 ? 'hover:text-green-500 mx-2 p-1 text-red-500 bg-gray-600 active:text-green-300 cursor-pointer px-3 mx-2' : 'text-green-500 cursor-pointer px-3 mx-2'} onClick={() => setSprache(0)}>D</button>
-          <button className={sprache === 1 ? 'hover:text-green-500 mx-2 p-1 text-red-500 bg-gray-600 active:text-green-300 cursor-pointer px-3 mx-2' : 'text-green-500 cursor-pointer px-3 mx-2'} onClick={() => setSprache(1)}>EN</button>
-
-          <button className={sprache === 2 ? 'hover:text-green-500 mx-2 p-1 text-red-500 bg-gray-600 active:text-green-300 cursor-pointer px-3 mx-2' : 'text-green-500 cursor-pointer px-3 mx-2'} onClick={() => setSprache(2)}>FR</button>
-          <button className={sprache === 3 ? 'hover:text-green-500 mx-2 p-1 text-red-500 bg-gray-600 cursor-pointer px-3 mx-2' : 'text-green-500 cursor-pointer px-3 mx-2'} onClick={() => setSprache(3)}>UK</button>
-          <button className={sprache === 4 ? 'hover:text-green-500 mx-2 p-1 text-red-500 bg-gray-600 cursor-pointer px-3 mx-2' : 'text-green-500 cursor-pointer px-3 mx-2'} onClick={() => setSprache(4)}>AR</button>
-        </motion.div> 
 
       </header>
 
@@ -66,7 +76,7 @@ export default function Header() {
             className="flex items-center gap-3 p-3 rounded-lg hover:text-gray-300 transition-colors mb-2"
             activeProps={{
               className:
-                'flex items-center gap-3 p-3 rounded-lg bg-gray-600 hover:bg-cyan-700 transition-colors mb-2 mx-2',
+                'flex items-center gap-3 p-3 rounded-lg  hover:bg-cyan-700 transition-colors mb-2 mx-2',
             }}
           >
 
@@ -80,7 +90,7 @@ export default function Header() {
             className="flex items-center gap-3 p-3 rounded-lg hover:text-gray-300 transition-colors mb-2"
             activeProps={{
               className:
-                'flex items-center gap-3 p-3 rounded-lg bg-gray-600 hover:bg-cyan-700 transition-colors mb-2',
+                'flex items-center gap-3 p-3 rounded-lg  hover:bg-cyan-700 transition-colors mb-2',
             }}
           >
 
@@ -94,7 +104,7 @@ export default function Header() {
             className="flex items-center gap-3 p-3 rounded-lg hover:text-gray-300 transition-colors mb-2"
             activeProps={{
               className:
-                'flex items-center gap-3 p-3 rounded-lg bg-gray-600 hover:bg-cyan-700 transition-colors mx-2 mb-2',
+                'flex items-center gap-3 p-3 rounded-lg  hover:bg-cyan-700 transition-colors mx-2 mb-2',
             }}
           >
 
@@ -111,7 +121,7 @@ export default function Header() {
             className="flex items-center gap-3 p-3 rounded-lg hover:text-gray-300 transition-colors mb-2"
             activeProps={{
               className:
-                'flex items-center gap-3 p-3 rounded-lg bg-gray-600 hover:bg-cyan-700 transition-colors mb-2',
+                'flex items-center gap-3 p-3 rounded-lg  hover:bg-cyan-700 transition-colors mb-2',
             }}
           >
 
@@ -125,7 +135,7 @@ export default function Header() {
             className="flex items-center gap-3 p-3 rounded-lg hover:text-gray-300 transition-colors mb-2"
             activeProps={{
               className:
-                'flex items-center gap-3 p-3 rounded-lg bg-gray-600 hover:bg-cyan-700 transition-colors mb-2',
+                'flex items-center gap-3 p-3 rounded-lg  hover:bg-cyan-700 transition-colors mb-2',
             }}
           >
 
@@ -139,7 +149,7 @@ export default function Header() {
             className="flex items-center gap-3 p-3 rounded-lg hover:text-gray-300 transition-colors mb-2"
             activeProps={{
               className:
-                'flex items-center gap-3 p-3 rounded-lg bg-gray-600 hover:bg-cyan-700 transition-colors mb-2',
+                'flex items-center gap-3 p-3 rounded-lg  hover:bg-cyan-700 transition-colors mb-2',
             }}
           >
 
@@ -151,5 +161,6 @@ export default function Header() {
         </nav>
       </aside>
     </div>
+    </>
   )
 }

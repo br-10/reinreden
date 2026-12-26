@@ -163,7 +163,9 @@ h1 {
   h2 {
     @apply text-xl tracking-wider text-gray-400;
   }
-
+ h1.titel {
+    @apply text-3xl tracking-widest text-gray-400 my-5;
+  }
   h2.titel {
     @apply text-3xl tracking-widest text-gray-400 my-5;
   }

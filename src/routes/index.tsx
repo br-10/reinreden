@@ -51,7 +51,7 @@ const Gruss = [
 //   )
 // }
 
-const Intro=["Demnächst starten wir das neue Projekt des K.O.M 'Rheinreden', eine Online-Zeitung für das Obere Mittelrheintal.\nDiese Online-Zeitung soll nicht von professionellen Journalisten organisiert und produziert werden, sondern von engagierten Bürgern und Bürgerinnen, also von allen Mitbürgern und Mitbürgerinnen, unabhängig von Alter und Nationalität.\nDabei will 'Rheinreden' in erster Linie kein weiteres Informationsblatt sein, sondern ein Forum für eine öffentliche Diskussion in Selbstbestimmung und Verantwortung jenseits der Praxis der Social Media-Besitzer und der bekannten etablierten Praxis in deren Medien.\nWer nähere Informationen über das Projekt bekommen möchte, kann sich zu unserem ersten Informationstreffen per Formular auf dieser Webseite anmelden. \nWir benachrichtigen Sie dann per Email über den Termin, die Uhrzeit und den Ort des Treffens. Siene Sie doch von Anfang an dabei, dann können Sie an unserer Satzung mitarbeiten.\nDer Ort wird abhängig sein von der Anzahl der angemeldeten Teilnehmer:innen."]
+const Intro=["Demnächst starten wir das neue Projekt des K.O.M 'Rheinreden', eine Online-Zeitung für das Obere Mittelrheintal.\n\nDiese Online-Zeitung soll nicht von professionellen Journalisten organisiert und produziert werden, sondern von engagierten Bürgern und Bürgerinnen, also von allen Mitbürgern und Mitbürgerinnen, unabhängig von Alter und Nationalität.\n\nDabei will 'Rheinreden' in erster Linie kein weiteres Informationsblatt sein, sondern ein Forum für eine öffentliche Diskussion, in der Fairness eine Selbstverständlichkeit ist.\n\n Seien Sie doch von Anfang an dabei, dann können Sie an unserer Satzung mitarbeiten."]
 
 function App() {
   // const [ansehen, setAnsehen] = React.useState(false)
@@ -64,13 +64,18 @@ function App() {
       <div className='flex-2 p-3'>
         <img className='shadow-xl' src={Loreley} alt="Loreley-Felsen" />
 
-        <h1 className=" mb-5 mt-3 text-white"> </h1>
-        <h2 className='text-2xl '>{Gruss[sprache]}</h2>
+        <h1 className=" mb-5  text-white"> </h1>
+        <h2 className='text-2xl py-6   '>{Gruss[sprache]}</h2>
+
 
 
         <p style={{ whiteSpace: "pre-line" }}>{Intro[sprache]}</p>
-        <p>Herzlich René</p>
-        <h2>&rarr;<Link to='/ausgabe1/anmeldung'>Zur Anmeldung</Link></h2>
+         <p className="mt-4">Im Moment bieten wir noch kein Formular für die Anmeldung an. Aber schreiben Sie uns einfach eine Kurzmitteilung wie 'Ich interessiere mich für das Projekt!'</p>
+        <p className="mt-2">Wir informieren Sie dann per Email über den Termin, die Uhrzeit und den Ort des nächsten Treffens.</p>
+         <p className="mt-2 font-bold"  >Email: kontakt@kulturnetz-oberes-mittelrhein.org</p>
+       
+        <p className="mt-10">Herzlich René</p>
+        {/* <Link  className="block pt-5 text-blue-500 hover:text-blue-700" to='/ausgabe1/anmeldung'>&rarr; Zur Anmeldung</Link> */}
 
 
 
